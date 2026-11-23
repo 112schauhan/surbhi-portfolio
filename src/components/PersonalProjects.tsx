@@ -26,15 +26,29 @@ const PersonalProjects = () => {
               ))}
             </div>
 
-            {project.github && (
-              <a
-                href={project.github}
-                target="_blank"
-                className="text-indigo-300 hover:text-indigo-200 transition-colors active:text-indigo-400"
-              >
-                View on GitHub →
-              </a>
-            )}
+            <div className="flex flex-wrap gap-4 mt-2">
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-indigo-300 hover:text-indigo-200 font-medium transition-colors active:text-indigo-400"
+                >
+                  View on Chrome Web Store →
+                </a>
+              )}
+
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-indigo-300 hover:text-indigo-200 transition-colors active:text-indigo-400"
+                >
+                  View on GitHub →
+                </a>
+              )}
+            </div>
           </div>
         ))}
       </div>

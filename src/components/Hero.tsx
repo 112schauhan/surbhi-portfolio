@@ -13,15 +13,15 @@ const Hero = () => {
         className="relative text-center px-6 max-w-3xl"
       >
         <p className="text-[--color-accent] font-medium text-sm uppercase tracking-wider mb-3">
-          Senior Software Engineer
+          Senior Full Stack & AI Engineer
         </p>
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight">
           Hi, I'm Surbhi Singh{" "}
           <span className="inline-block animate-bounce">👋</span>
         </h1>
         <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed">
-          I specialize in AI-driven systems, scalable cloud-native architecture,
-          and full-stack engineering.
+          Building scalable React & Python applications, RAG pipelines, and
+          enterprise GenAI workflows with 6+ years of production experience.
         </p>
 
         <div className="flex flex-wrap gap-4 justify-center">
@@ -34,7 +34,7 @@ const Hero = () => {
             View My Work
           </motion.a>
           <motion.a
-            href="/Surbhi-CV.pdf"
+            href="/Surbhi-Singh-Full-Stack-AI.pdf"
             download
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.98 }}
