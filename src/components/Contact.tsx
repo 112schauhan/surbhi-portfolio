@@ -45,7 +45,7 @@ const Contact = () => {
           </motion.a>
 
           {/* Phone */}
-          <motion.a
+          {/* <motion.a
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             href="tel:+917011174427"
@@ -56,7 +56,7 @@ const Contact = () => {
               <h4 className="font-semibold text-white">Phone</h4>
               <p className="text-slate-300">+91-7011174427</p>
             </div>
-          </motion.a>
+          </motion.a> */}
 
           {/* LinkedIn */}
           <motion.a
